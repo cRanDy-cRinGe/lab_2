@@ -5,16 +5,23 @@
     <meta charset="UTF-8">
     <title>Моє Резюме (CV)</title>
     <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
 </head>
 
 <body>
+
+    <div class="header-container">
+        <span class="header-title">Робота із JavaScript</span>
+        <button id="theme-toggle" class="theme-btn">Перемкнути тему (День/Ніч)</button>
+    </div>
 
     <h1>Вільховий Роман</h1>
     <p>
         <strong>Email:</strong> <a href="mailto:romanvilhovij@gmail.com">romanvilhovij@gmail.com</a> <br>
         <strong>Телефон:</strong> +380 (63) 633661399 <br>
-        <strong>Місто:</strong> ЛЬвів <br>
-        <strong>GitHub:</strong> <a href="https://github.com/cRanDy-cRinGe/">https://github.com/cRanDy-cRinGe</a>
+        <strong>Місто:</strong> Львів <br>
+        <strong>GitHub:</strong> <a href="https://github.com/cRanDy-cRinGe/"
+            target="_blank">https://github.com/cRanDy-cRinGe</a>
     </p>
 
     <hr>
@@ -49,7 +56,7 @@
         </tr>
         <tr>
             <td>Junior HTML Developer</td>
-            <td>Фріланс / Навчальні проекти</td>S
+            <td>Фріланс / Навчальні проекти</td>
             <td>01.2023 - дотепер</td>
             <td>
                 <ul>
@@ -88,6 +95,39 @@
         <li>Читання технічної літератури</li>
         <li>Активний відпочинок</li>
     </ul>
+
+    <hr>
+
+    <h2>Коментарі попередніх роботодавців</h2>
+    <div id="comments-container">
+        <p>Завантаження коментарів...</p>
+    </div>
+
+    <footer>
+        <p id="system-info"></p>
+    </footer>
+
+    <div id="feedback-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>Форма зворотнього зв'язку</h2>
+            <form id="feedback-form" action="https://formspree.io/f/xjgzwkpn" method="POST">
+                <div class="form-group">
+                    <input type="text" name="name" placeholder="Ваше ім'я" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" name="email" placeholder="Ваш email" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" name="phone" placeholder="Номер телефону" required>
+                </div>
+                <div class="form-group">
+                    <textarea name="message" placeholder="Ваше повідомлення" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Відправити</button>
+            </form>
+        </div>
+    </div>
 
 </body>
 
